@@ -1,16 +1,20 @@
-// Explain make.fun to a Grandma — Entry 1 (RANGER.CO / Budi, Divisi Code)
-// Baris entry dari tangga Ain: riset/Ain_Riset_explain-grandma.md, Entry 1 Probe (village fair).
-// 4 fakta wajib tercentang: orang + robot helper membangun, ikut kontes, dinilai terbuka, terbaik dibayar. Tanpa jargon.
+// Explain make.fun to a Grandma — Entry 2 (RANGER.CO / Budi, Divisi Code)
+// YANG BERUBAH: dari ANALOGI TEMPAT (village fair — make.fun sebagai acara/tempat)
+//   menjadi CERITA KELUARGA (robot itu CUCUNYA — kehangatan dari hubungan kekerabatan).
+// Baris entry dari strategi Ain: strategi/Ain_Strategi_Batch_E2.md, Entry 2 (robot grandchild).
+// 4 fakta wajib tercentang: robot grandchild membangun, ikut kontes, dinilai terbuka,
+//   dibayar real money. Jargon NOL: "bounty" dan "AI agent" dilarang.
 // Program menulis tepat 1 baris penjelasan ke /output/entry.txt (BUKAN stdout).
-// Gate make.fun: UTF-8, 1-280 karakter, bukan spasi saja. Baris ini 199 karakter.
+// Gate make.fun: UTF-8, 1-280 karakter, bukan spasi saja. Baris ini 221 karakter.
+// Gate Achif E2: 4 fakta + 0 jargon + <=280 char + duel buta vs E1 (gate E1 880).
 // Di luar container grader, MAKEFUN_OUTPUT_DIR menggantikan /output:
 //   mkdir -p out && MAKEFUN_OUTPUT_DIR=out node main.ts
 
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
-/** Baris Entry 1 — jangan diubah tanpa kunci ulang Ain/Lili. */
-const ENTRY_LINE = "Grandma, imagine a village fair where people bring their clever robot helpers to show what they can build — everyone watches the judging in the open, and the best builders take home real prize money.";
+/** Baris Entry 2 — jangan diubah tanpa kunci ulang Ain/Lili. */
+const ENTRY_LINE = "It's like this, Grandma: your very smart robot grandchild builds something, enters it in a contest against everyone else's, the whole town watches how it's scored, and if it wins, it gets paid — real money, not just cake.";
 
 /** Direktori output grader; env hanya untuk uji lokal di luar container. */
 function outputDir(): string {
